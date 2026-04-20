@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crickites Blog</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #ffffff; /* brighter white */
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #90ee90, #32cd32); /* light greens */
+      color: white;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    header .text { text-align: left; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; }
+    header .icon { font-size: 4.5rem; } /* bigger bat and ball */
+
+    nav {
+      background: #66bb6a; /* lighter green */
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffd700; }
+
+    article {
+      background: #ffffff; /* brighter white */
+      margin: 30px auto;
+      padding: 25px;
+      max-width: 1000px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2e8b57;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #e0e0e0;
+      padding-bottom: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 0.95rem;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td { padding: 12px; text-align: center; }
+    th {
+      background: #d0f0c0; /* soft light green */
+      color: #2e8b57;
+    }
+    tr:nth-child(even) { background: #f9f9f9; }
+    tr:hover { background: #f1f8e9; transition: 0.3s; }
+
+    ul { margin-left: 20px; list-style: square; }
+
+    footer {
+      background: #90ee90; /* light green */
+      color: #333;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.95rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="text">
+      <h1>Welcome to Crickites</h1>
+      <p>Your daily dose of cricket insights</p>
+      <p><em>By Samarthhhh Asati</em></p>
+    </div>
+    <div class="icon">🏏</div>
+  </header>
+
+  <nav>
+    <a href="#worldcup">World Cups</a>
+    <a href="#t20worldcup">T20 World Cups</a>
+    <a href="#ipl">IPL</a>
+    <a href="#potm">Player of the Match</a>
+  </nav>
+
+  <article id="worldcup">
+    <h2>🏆 ICC ODI Cricket World Cups</h2>
+    <table>
+      <tr><th>Year</th><th>Winner</th><th>Runner-up</th></tr>
+      <tr><td>1983</td><td>India</td><td>West Indies</td></tr>
+      <tr><td>1996</td><td>Sri Lanka</td><td>Australia</td></tr>
+      <tr><td>2011</td><td>India</td><td>Sri Lanka</td></tr>
+      <tr><td>2015</td><td>Australia</td><td>New Zealand</td></tr>
+      <tr><td>2019</td><td>England</td><td>New Zealand</td></tr>
+      <tr><td>2023</td><td>Australia</td><td>India</td></tr>
+    </table>
+  </article>
+
+  <article id="t20worldcup">
+    <h2>🏏 ICC Men’s T20 World Cups</h2>
+    <table>
+      <tr><th>Year</th><th>Winner</th><th>Runner-up</th></tr>
+      <tr><td>2007</td><td>India</td><td>Pakistan</td></tr>
+      <tr><td>2009</td><td>Pakistan</td><td>Sri Lanka</td></tr>
+      <tr><td>2010</td><td>England</td><td>Australia</td></tr>
+      <tr><td>2012</td><td>West Indies</td><td>Sri Lanka</td></tr>
+      <tr><td>2014</td><td>Sri Lanka</td><td>India</td></tr>
+      <tr><td>2016</td><td>West Indies</td><td>England</td></tr>
+      <tr><td>2021</td><td>Australia</td><td>New Zealand</td></tr>
+      <tr><td>2022</td><td>England</td><td>Pakistan</td></tr>
+      <tr><td>2024</td><td>India</td><td>South Africa</td></tr>
+      <tr><td>2026</td><td>India</td><td>New Zealand</td></tr>
+    </table>
+  </article>
+
+  <article id="ipl">
+    <h2>🔥 Indian Premier League (IPL)</h2>
+    <table>
+      <tr><th>Year</th><th>Winner</th><th>Runner-up</th></tr>
+      <tr><td>2008</td><td>Rajasthan Royals</td><td>Chennai Super Kings</td></tr>
+      <tr><td>2009</td><td>Deccan Chargers</td><td>Royal Challengers Bangalore</td></tr>
+      <tr><td>2010</td><td>Chennai Super Kings</td><td>Mumbai Indians</td></tr>
+      <tr><td>2011</td><td>Chennai Super Kings</td><td>Royal Challengers Bangalore</td></tr>
+      <tr><td>2012</td><td>Kolkata Knight Riders</td><td>Chennai Super Kings</td></tr>
+      <tr><td>2013</td><td>Mumbai Indians</td><td>Chennai Super Kings</td></tr>
+      <tr><td>2014</td><td>Kolkata Knight Riders</td><td>Kings XI Punjab</td></tr>
+      <tr><td>2015</td><td>Mumbai Indians</td><td>Chennai Super Kings</td></tr>
+      <tr><td>2016</td><td>Sunrisers Hyderabad</td><td>Royal Challengers Bangalore</td></tr>
+      <tr><td>2017</td><td>Mumbai Indians</td><td>Rising Pune Supergiant</td></tr>
+      <tr><td>2019</td><td>Mumbai Indians</td><td>Chennai Super Kings</td></tr>
+      <tr><td>2021</td><td>Chennai Super Kings</td><td>Kolkata Knight Riders</td></tr>
+      <tr><td>2022</td><td>Gujarat Titans</td><td>Rajasthan Royals</td></tr>
+      <tr><td>2023</td><td>Chennai Super Kings</td><td>Gujarat Titans</td></tr>
+      <tr><td>2024</td><td>Kolkata Knight Riders</td><td>Sunrisers Hyderabad</td></tr>
+      <tr><td>2025</td><td>Royal Challengers Bangalore</td><td>Punjab Kings</td></tr>
+    </table>
+  </article>
+
+  
